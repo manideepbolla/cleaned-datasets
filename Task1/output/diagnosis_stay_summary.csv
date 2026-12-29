@@ -1,0 +1,9 @@
+Diagnosis,Stays,MedianStayDays,MeanStayDays
+Stroke,159,12.0,12.18
+Heart Failure,143,11.0,11.76
+COPD,144,10.0,9.87
+Chronic Kidney Disease,103,8.0,8.74
+Pneumonia,149,7.0,7.57
+Type 2 Diabetes,203,6.0,6.39
+Hypertension,174,4.0,3.93
+Asthma,125,3.0,2.96

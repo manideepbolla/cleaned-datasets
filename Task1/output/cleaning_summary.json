@@ -1,0 +1,41 @@
+{
+  "task": "Workora Healthcare & Pharmacy Data Analytics - Task 1: Healthcare Data Cleaning & Understanding",
+  "source_file": "patients_admissions_raw.csv",
+  "raw_shape": [
+    1220,
+    23
+  ],
+  "clean_shape": [
+    1200,
+    26
+  ],
+  "rows_raw": 1220,
+  "exact_duplicate_rows_removed": 14,
+  "repeated_patientid_groups": 6,
+  "repeated_patientid_extra_rows_removed": 6,
+  "rows_clean": 1200,
+  "unique_patientids_clean": 1200,
+  "raw_sha256": "627ad7b7ce74096a81ad30007401b26be4d8031ab843ff9c232922f133bb8d38",
+  "raw_sha256_after": "627ad7b7ce74096a81ad30007401b26be4d8031ab843ff9c232922f133bb8d38",
+  "all_quality_checks_passed": true,
+  "quality_check_count": 23,
+  "findings": [
+    "Stroke had the longest median stay at 12 days; the overall median stay was 7 days (159 stays).",
+    "807 of 1,200 stays (67.2%) were recorded as Improved at discharge.",
+    "Pune accounted for the largest share of admissions: 578 of 1,200 stays (48.2%)."
+  ],
+  "output_files": [
+    "patients_clean.csv",
+    "cleaning_issues.csv",
+    "missingness_summary.csv",
+    "numeric_statistics.csv",
+    "category_statistics.csv",
+    "diagnosis_stay_summary.csv",
+    "hospital_site_summary.csv",
+    "quality_checks.csv",
+    "patient_id_conflicts.csv",
+    "patient_id_conflict_rows_removed.csv",
+    "exact_duplicate_rows_removed.csv",
+    "clean_file_missing_counts.csv"
+  ]
+}

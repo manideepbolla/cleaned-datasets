@@ -1,0 +1,28 @@
+Column,Category,Count,Percent
+Sex,Male,621,51.7
+Sex,Female,573,47.8
+Sex,Missing,6,0.5
+Diagnosis,Type 2 Diabetes,203,16.9
+Diagnosis,Hypertension,174,14.5
+Diagnosis,Stroke,159,13.2
+Diagnosis,Pneumonia,149,12.4
+Diagnosis,COPD,144,12.0
+Diagnosis,Heart Failure,143,11.9
+Diagnosis,Asthma,125,10.4
+Diagnosis,Chronic Kidney Disease,103,8.6
+HospitalSite,Pune,578,48.2
+HospitalSite,Nagpur,387,32.2
+HospitalSite,Nashik,235,19.6
+TreatmentOutcome,Improved,807,67.2
+TreatmentOutcome,Stable,296,24.7
+TreatmentOutcome,Worsened,97,8.1
+DischargeDisposition,Home,796,66.3
+DischargeDisposition,Home care,166,13.8
+DischargeDisposition,Rehabilitation,136,11.3
+DischargeDisposition,Transferred,66,5.5
+DischargeDisposition,Died,36,3.0
+FollowUpBooked,Yes,895,74.6
+FollowUpBooked,No,305,25.4
+Readmitted30Days,No,1056,88.0
+Readmitted30Days,Yes,142,11.8
+Readmitted30Days,Missing,2,0.2

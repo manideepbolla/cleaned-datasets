@@ -1,0 +1,13 @@
+Column,Missing rows,Classification,Decision
+Dosage,15,Missing in source,Left blank; no value was imputed.
+BloodPressure,20,Missing in source,Left blank; no value was imputed.
+HeartRate,10,Missing in source,Left blank; no value was imputed.
+WeightKg,12,Missing in source,Left blank; no value was imputed.
+HeightCm,8,Missing in source,Left blank; no value was imputed.
+ComorbidityCount,11,Missing in source,Left blank; no value was imputed.
+DateOfBirth,10,Missing in source or invalid/future,"Retained blank; 7 source blank(s), 3 invalid/future blank(s)."
+HbA1c (diabetes only),17,Missing for diabetes stays,Left blank; no value was imputed.
+HbA1c (non-diabetes stays),997,Expected blank,Correctly blank because the data dictionary says HbA1c is measured for diabetes stays only.
+Sex,6,Hidden missing value (Unknown),Unknown was set to blank; no sex was inferred.
+Readmitted30Days,2,Logical conflict (deceased stay),Set Yes to blank when DischargeDisposition was Died.
+DoseValue,19,Source blank or rejected by dose rule,Blank for missing source dose or dose that could not be accepted under the medicine-specific range.

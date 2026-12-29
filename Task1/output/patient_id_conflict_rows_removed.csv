@@ -1,0 +1,7 @@
+PatientID,DateOfBirth,Age,Sex,HospitalSite,AdmissionDate,DischargeDate,Diagnosis,ICD10,PrimaryMedication,Dosage,BloodPressure,HeartRate,WeightKg,HeightCm,HbA1c,ComorbidityCount,PriorAdmissions12M,LengthOfStayDays,TreatmentOutcome,DischargeDisposition,FollowUpBooked,Readmitted30Days,_RawCSVRow
+WKP-10040,1942-01-20,84,Female,Pune,2026-03-21,2026-04-01,Stroke,I63,Aspirin,150mg,128/82,83,62.9,147,,2,1,11,Improved,Rehabilitation,Yes,No,636
+WKP-10080,1972-09-25,52,Female,Nashik,2025-08-06,2025-08-14,Heart Failure,I50,Bisoprolol,5 mg,126/71 mmHg,84,60.4,146,,0,1,8,Improved,Home,No,No,824
+WKP-10125,1975-07-11,50,Female,Pune,2025-12-27,2026-01-06,Type 2 Diabetes,E11,Metformin,1000mg,119/84,108,60.4,156,10.5,4,4,10,Improved,Home,Yes,No,969
+WKP-10255,1974-02-13,52,Male,Pune,2026-06-22,2026-06-28,Stroke,I63,Clopidogrel,75mg,134/74,95,70.8,160,,2,1,6,Improved,Rehabilitation,Yes,No,833
+WKP-10748,1959-02-03,66,Male,Nagpur,2025-08-06,2025-08-19,Stroke,I63,Atorvastatin,40 mg,126/78,74,63.2,163,,3,2,13,Stable,Rehabilitation,Yes,Yes,764
+WKP-10919,1987-05-16,38,Male,Pune,2025-06-19,2025-06-23,Type 2 Diabetes,E11,Insulin glargine,16units,114/62,65,94.8,157,,0,0,4,Improved,Home,No,No,937

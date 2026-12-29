@@ -1,0 +1,7 @@
+PatientID,RetainedRawCSVRow,RemovedRawCSVRow,DifferentColumns,RetainedValues,RemovedValues
+WKP-10040,43,636,HeartRate,"{""HeartRate"": ""77""}","{""HeartRate"": ""83""}"
+WKP-10080,83,824,HeartRate,"{""HeartRate"": ""78""}","{""HeartRate"": ""84""}"
+WKP-10125,128,969,BloodPressure,"{""BloodPressure"": ""125/84""}","{""BloodPressure"": ""119/84""}"
+WKP-10255,260,833,BloodPressure,"{""BloodPressure"": ""130/74""}","{""BloodPressure"": ""134/74""}"
+WKP-10748,298,764,BloodPressure,"{""BloodPressure"": ""120/78""}","{""BloodPressure"": ""126/78""}"
+WKP-10919,353,937,HeartRate,"{""HeartRate"": ""60""}","{""HeartRate"": ""65""}"

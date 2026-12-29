@@ -1,0 +1,11 @@
+Column,Count,Missing,Mean,Median,SD,Min,Max,Population note
+Age,1200,0,56.35,58.0,15.22,18.0,94.0,All clean stays
+Systolic,1178,22,119.97,120.0,14.49,92.0,166.0,All clean stays
+Diastolic,1179,21,72.81,73.0,10.17,52.0,113.0,All clean stays
+HeartRate,1187,13,81.16,81.0,11.13,48.0,121.0,All clean stays
+WeightKg,1186,14,68.08,67.45,13.5,32.0,118.3,All clean stays
+HeightCm,1192,8,161.33,161.0,9.1,136.0,186.0,All clean stays
+HbA1c,186,17,8.47,8.55,1.41,5.9,12.1,Diabetes stays only
+ComorbidityCount,1189,11,2.15,2.0,1.57,0.0,8.0,All clean stays
+PriorAdmissions12M,1200,0,0.94,1.0,1.08,0.0,7.0,All clean stays
+LengthOfStayDays,1200,0,7.85,7.0,4.38,1.0,28.0,All clean stays

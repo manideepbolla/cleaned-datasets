@@ -1,0 +1,24 @@
+Check,Status,Detail
+One row per PatientID,PASS,Rows=1200; unique PatientIDs=1200
+Final row count,PASS,"Expected 1,200; found 1200"
+All admission/discharge dates parse,PASS,Admission invalid=0; discharge invalid=0
+Discharge is not before admission,PASS,Rows with discharge before admission=0
+LengthOfStayDays agrees with dates,PASS,Mismatches=0
+No DateOfBirth after admission,PASS,Rows=0
+Age within 18-100,PASS,Min=18; max=94; missing=0
+HeartRate within 35-180,PASS,Min=48.0; max=121.0; missing=13
+WeightKg within 30-200,PASS,Min=32.0; max=118.3; missing=14
+HeightCm within 130-210,PASS,Min=136.0; max=186.0; missing=8
+HbA1c within 4-18,PASS,Min=5.9; max=12.1; missing=1014
+ComorbidityCount within 0-10,PASS,Min=0.0; max=8.0; missing=11
+PriorAdmissions12M within 0-12,PASS,Min=0; max=7; missing=0
+LengthOfStayDays within 0-60,PASS,Min=1; max=28; missing=0
+Systolic greater than Diastolic when both present,PASS,Comparable readings=1177; failures=0
+Sex values canonical,PASS,"Distinct nonmissing values=['Female', 'Male']"
+Diagnosis matches ICD10,PASS,Compared each clean Diagnosis with the eight-code mapping
+HbA1c populated only for diabetes,PASS,Non-diabetes HbA1c populated=0
+Yes/No labels canonical,PASS,FollowUpBooked and Readmitted30Days contain only Yes/No or blank
+No deceased stay marked readmitted,PASS,Rows=0
+Each medicine has the reference unit,PASS,DoseUnit checked against the medicine table
+Dose values within each medicine reference range,PASS,Nonmissing dose values checked against the data dictionary
+Raw input unchanged,PASS,SHA-256=627ad7b7ce74096a81ad30007401b26be4d8031ab843ff9c232922f133bb8d38
